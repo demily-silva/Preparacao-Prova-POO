@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="POO Sprint">
+  <rect width="128" height="128" rx="18" fill="#12201f"/>
+  <path d="M28 34h46c15 0 26 10 26 24s-11 24-26 24H52v18H28V34Z" fill="#f7f2e8"/>
+  <path d="M52 56v6h20c4 0 7-2 7-6s-3-6-7-6H52v6Z" fill="#2f7d68"/>
+  <path d="M72 94 98 68l-10-10-26 26v10h10Z" fill="#c75f3a"/>
+</svg>
